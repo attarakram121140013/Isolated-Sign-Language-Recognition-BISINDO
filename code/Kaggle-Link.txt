@@ -1,0 +1,23 @@
+Codes Testing: 
+https://www.kaggle.com/code/attarakramabdillah/codes-testing
+
+VideoMAE:
+https://www.kaggle.com/code/attarakramabdillah/videomae-lr
+https://www.kaggle.com/code/attarakramabdillah/videomae-wd
+https://www.kaggle.com/code/attarakramabdillah/videomae-samplingmethod
+
+
+VideoViT:
+
+
+https://www.kaggle.com/code/attarakramabdillah/videovit-samplingmethod
+https://www.kaggle.com/code/attarakramabdillah/videovit-samplingmethod8
+https://www.kaggle.com/code/attarakramabdillah/videovit-samplingmethod32
+https://www.kaggle.com/code/attarakramabdillah/videovit-controlledfinal
+https://www.kaggle.com/code/attarakramabdillah/videovit-bestconfigfinal
+
+I3DResNet:
+https://www.kaggle.com/code/attarakramabdillah/i3dresnet-lr-2-5e-4
+https://www.kaggle.com/code/attarakramabdillah/i3dresnet-wd
+https://www.kaggle.com/code/attarakramabdillah/i3dresnet-samplingmethod8-1
+https://www.kaggle.com/code/attarakramabdillah/i3dresnet-controlledfinal

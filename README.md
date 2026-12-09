@@ -50,10 +50,6 @@ The selected configurations are evaluated using:
 - Precision
 - Recall
 - F1-score
-- Number of parameters
-- GPU memory consumption
-- Training time
-- Inference latency
 
 ### 6. Cross-Dataset Generalization
 Additional experiments are conducted using an external BISINDO dataset to investigate the generalization capability of the trained models across different datasets.

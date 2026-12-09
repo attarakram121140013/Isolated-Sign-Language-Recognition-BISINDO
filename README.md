@@ -27,6 +27,7 @@ Video preprocessing includes:
 - Frame resizing and extraction.
 - Temporal frame sampling.
 - Frame-level augmentation during training.
+- Frame Caching
 
 The experiments investigate three temporal sampling strategies:
 - Random Segment Sampling
